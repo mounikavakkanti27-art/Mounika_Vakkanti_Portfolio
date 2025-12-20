@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mounika Portfolio!</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}"></link>
+</head>
+    
+<body>
+<nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+</nav>
+    
+{% block content %}{% endblock %}
+</body>   
+</html>
